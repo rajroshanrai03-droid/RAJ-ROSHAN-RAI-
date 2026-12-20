@@ -1,0 +1,6 @@
+{
+  "name": "Cabinet Hall",
+  "description": "A curated collection of four classic arcade games with responsive keyboard and touch controls, synthesized sound effects, and local high-score leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
